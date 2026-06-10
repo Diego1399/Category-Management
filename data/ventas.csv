@@ -1,0 +1,182 @@
+
+fecha,sku,producto,categoria,unidades,monto
+2026-01-01,ELEC001,Smartphone Samsung A54,Electronica,20,9864.82
+2026-02-01,ELEC001,Smartphone Samsung A54,Electronica,24,11713.56
+2026-03-01,ELEC001,Smartphone Samsung A54,Electronica,46,22891.79
+2026-04-01,ELEC001,Smartphone Samsung A54,Electronica,23,11315.31
+2026-05-01,ELEC001,Smartphone Samsung A54,Electronica,30,15194.11
+2026-06-01,ELEC001,Smartphone Samsung A54,Electronica,71,35391.11
+2026-01-01,ELEC002,Auriculares Bluetooth Sony,Electronica,77,6724.05
+2026-02-01,ELEC002,Auriculares Bluetooth Sony,Electronica,59,5258.52
+2026-03-01,ELEC002,Auriculares Bluetooth Sony,Electronica,65,5941.83
+2026-04-01,ELEC002,Auriculares Bluetooth Sony,Electronica,67,5883.44
+2026-05-01,ELEC002,Auriculares Bluetooth Sony,Electronica,123,11272.74
+2026-06-01,ELEC002,Auriculares Bluetooth Sony,Electronica,149,13789.14
+2026-01-01,ELEC003,Laptop HP 15 pulgadas,Electronica,9,10665.89
+2026-02-01,ELEC003,Laptop HP 15 pulgadas,Electronica,13,15938.42
+2026-03-01,ELEC003,Laptop HP 15 pulgadas,Electronica,13,15196.98
+2026-04-01,ELEC003,Laptop HP 15 pulgadas,Electronica,17,20142.04
+2026-05-01,ELEC003,Laptop HP 15 pulgadas,Electronica,11,13490.14
+2026-06-01,ELEC003,Laptop HP 15 pulgadas,Electronica,16,19356.15
+2026-01-01,ELEC004,Tablet Lenovo Tab M10,Electronica,32,9516.32
+2026-02-01,ELEC004,Tablet Lenovo Tab M10,Electronica,31,9402.11
+2026-03-01,ELEC004,Tablet Lenovo Tab M10,Electronica,26,7645.84
+2026-04-01,ELEC004,Tablet Lenovo Tab M10,Electronica,37,11019.35
+2026-05-01,ELEC004,Tablet Lenovo Tab M10,Electronica,63,18700.11
+2026-06-01,ELEC004,Tablet Lenovo Tab M10,Electronica,32,9330.18
+2026-01-01,ELEC005,Smartwatch Xiaomi Band 8,Electronica,72,3505.6
+2026-02-01,ELEC005,Smartwatch Xiaomi Band 8,Electronica,102,5042.28
+2026-03-01,ELEC005,Smartwatch Xiaomi Band 8,Electronica,107,5481.97
+2026-04-01,ELEC005,Smartwatch Xiaomi Band 8,Electronica,110,5380.0
+2026-05-01,ELEC005,Smartwatch Xiaomi Band 8,Electronica,152,7711.1
+2026-06-01,ELEC005,Smartwatch Xiaomi Band 8,Electronica,159,7900.43
+2026-01-01,ELEC006,Cargador Inalambrico 15W,Electronica,177,4327.25
+2026-02-01,ELEC006,Cargador Inalambrico 15W,Electronica,169,4108.55
+2026-03-01,ELEC006,Cargador Inalambrico 15W,Electronica,143,3500.67
+2026-04-01,ELEC006,Cargador Inalambrico 15W,Electronica,332,8079.4
+2026-05-01,ELEC006,Cargador Inalambrico 15W,Electronica,292,7283.09
+2026-06-01,ELEC006,Cargador Inalambrico 15W,Electronica,305,7786.94
+2026-01-01,ROPA001,Camiseta Basica Hombre,Ropa y Calzado,120,2343.32
+2026-02-01,ROPA001,Camiseta Basica Hombre,Ropa y Calzado,266,5242.95
+2026-03-01,ROPA001,Camiseta Basica Hombre,Ropa y Calzado,269,5310.69
+2026-04-01,ROPA001,Camiseta Basica Hombre,Ropa y Calzado,196,4024.72
+2026-05-01,ROPA001,Camiseta Basica Hombre,Ropa y Calzado,458,9414.64
+2026-06-01,ROPA001,Camiseta Basica Hombre,Ropa y Calzado,389,7968.63
+2026-01-01,ROPA002,Jeans Skinny Mujer,Ropa y Calzado,98,5928.03
+2026-02-01,ROPA002,Jeans Skinny Mujer,Ropa y Calzado,87,5179.65
+2026-03-01,ROPA002,Jeans Skinny Mujer,Ropa y Calzado,72,4391.49
+2026-04-01,ROPA002,Jeans Skinny Mujer,Ropa y Calzado,150,9051.92
+2026-05-01,ROPA002,Jeans Skinny Mujer,Ropa y Calzado,120,7384.14
+2026-06-01,ROPA002,Jeans Skinny Mujer,Ropa y Calzado,114,6732.53
+2026-01-01,ROPA003,Zapatillas Running Nike,Ropa y Calzado,19,2467.73
+2026-02-01,ROPA003,Zapatillas Running Nike,Ropa y Calzado,23,2995.64
+2026-03-01,ROPA003,Zapatillas Running Nike,Ropa y Calzado,26,3374.73
+2026-04-01,ROPA003,Zapatillas Running Nike,Ropa y Calzado,56,7291.53
+2026-05-01,ROPA003,Zapatillas Running Nike,Ropa y Calzado,68,9066.8
+2026-06-01,ROPA003,Zapatillas Running Nike,Ropa y Calzado,49,6330.91
+2026-01-01,ROPA004,Chaqueta Impermeable,Ropa y Calzado,78,7026.62
+2026-02-01,ROPA004,Chaqueta Impermeable,Ropa y Calzado,48,4206.53
+2026-03-01,ROPA004,Chaqueta Impermeable,Ropa y Calzado,57,5046.37
+2026-04-01,ROPA004,Chaqueta Impermeable,Ropa y Calzado,78,7106.75
+2026-05-01,ROPA004,Chaqueta Impermeable,Ropa y Calzado,70,6452.53
+2026-06-01,ROPA004,Chaqueta Impermeable,Ropa y Calzado,111,9831.87
+2026-01-01,ROPA005,Vestido Casual Mujer,Ropa y Calzado,83,4057.63
+2026-02-01,ROPA005,Vestido Casual Mujer,Ropa y Calzado,95,4675.82
+2026-03-01,ROPA005,Vestido Casual Mujer,Ropa y Calzado,117,5740.19
+2026-04-01,ROPA005,Vestido Casual Mujer,Ropa y Calzado,79,3914.69
+2026-05-01,ROPA005,Vestido Casual Mujer,Ropa y Calzado,127,6435.99
+2026-06-01,ROPA005,Vestido Casual Mujer,Ropa y Calzado,78,3952.61
+2026-01-01,ROPA006,Calcetines Pack x6,Ropa y Calzado,294,3761.47
+2026-02-01,ROPA006,Calcetines Pack x6,Ropa y Calzado,140,1779.34
+2026-03-01,ROPA006,Calcetines Pack x6,Ropa y Calzado,164,2098.38
+2026-04-01,ROPA006,Calcetines Pack x6,Ropa y Calzado,353,4670.22
+2026-05-01,ROPA006,Calcetines Pack x6,Ropa y Calzado,430,5435.08
+2026-06-01,ROPA006,Calcetines Pack x6,Ropa y Calzado,396,5288.79
+2026-01-01,ALIM001,Cafe Molido Premium 500g,Alimentos y Bebidas,312,3988.77
+2026-02-01,ALIM001,Cafe Molido Premium 500g,Alimentos y Bebidas,177,2259.74
+2026-03-01,ALIM001,Cafe Molido Premium 500g,Alimentos y Bebidas,254,3233.07
+2026-04-01,ALIM001,Cafe Molido Premium 500g,Alimentos y Bebidas,180,2305.26
+2026-05-01,ALIM001,Cafe Molido Premium 500g,Alimentos y Bebidas,436,5590.66
+2026-06-01,ALIM001,Cafe Molido Premium 500g,Alimentos y Bebidas,466,6233.28
+2026-01-01,ALIM002,Aceite de Oliva Extra Virgen 1L,Alimentos y Bebidas,229,2285.88
+2026-02-01,ALIM002,Aceite de Oliva Extra Virgen 1L,Alimentos y Bebidas,130,1335.22
+2026-03-01,ALIM002,Aceite de Oliva Extra Virgen 1L,Alimentos y Bebidas,287,2791.6
+2026-04-01,ALIM002,Aceite de Oliva Extra Virgen 1L,Alimentos y Bebidas,209,2098.46
+2026-05-01,ALIM002,Aceite de Oliva Extra Virgen 1L,Alimentos y Bebidas,359,3593.11
+2026-06-01,ALIM002,Aceite de Oliva Extra Virgen 1L,Alimentos y Bebidas,233,2269.03
+2026-01-01,ALIM003,Cereales Granola 400g,Alimentos y Bebidas,128,933.87
+2026-02-01,ALIM003,Cereales Granola 400g,Alimentos y Bebidas,238,1741.96
+2026-03-01,ALIM003,Cereales Granola 400g,Alimentos y Bebidas,346,2603.81
+2026-04-01,ALIM003,Cereales Granola 400g,Alimentos y Bebidas,174,1296.94
+2026-05-01,ALIM003,Cereales Granola 400g,Alimentos y Bebidas,350,2592.62
+2026-06-01,ALIM003,Cereales Granola 400g,Alimentos y Bebidas,246,1866.44
+2026-01-01,ALIM004,Bebida Energetica Pack x12,Alimentos y Bebidas,147,3592.17
+2026-02-01,ALIM004,Bebida Energetica Pack x12,Alimentos y Bebidas,207,5115.88
+2026-03-01,ALIM004,Bebida Energetica Pack x12,Alimentos y Bebidas,348,8440.49
+2026-04-01,ALIM004,Bebida Energetica Pack x12,Alimentos y Bebidas,372,9572.99
+2026-05-01,ALIM004,Bebida Energetica Pack x12,Alimentos y Bebidas,195,4874.77
+2026-06-01,ALIM004,Bebida Energetica Pack x12,Alimentos y Bebidas,258,6594.76
+2026-01-01,ALIM005,Proteina Whey Chocolate 1kg,Alimentos y Bebidas,259,10223.79
+2026-02-01,ALIM005,Proteina Whey Chocolate 1kg,Alimentos y Bebidas,201,8136.15
+2026-03-01,ALIM005,Proteina Whey Chocolate 1kg,Alimentos y Bebidas,315,12828.96
+2026-04-01,ALIM005,Proteina Whey Chocolate 1kg,Alimentos y Bebidas,255,10391.47
+2026-05-01,ALIM005,Proteina Whey Chocolate 1kg,Alimentos y Bebidas,293,11438.38
+2026-06-01,ALIM005,Proteina Whey Chocolate 1kg,Alimentos y Bebidas,416,16251.98
+2026-01-01,ALIM006,Miel Organica 350g,Alimentos y Bebidas,142,2084.58
+2026-02-01,ALIM006,Miel Organica 350g,Alimentos y Bebidas,160,2429.72
+2026-03-01,ALIM006,Miel Organica 350g,Alimentos y Bebidas,192,2939.02
+2026-04-01,ALIM006,Miel Organica 350g,Alimentos y Bebidas,291,4468.18
+2026-05-01,ALIM006,Miel Organica 350g,Alimentos y Bebidas,364,5500.32
+2026-06-01,ALIM006,Miel Organica 350g,Alimentos y Bebidas,422,6137.35
+2026-01-01,HOGA001,Set Sabanas Microfibra Queen,Hogar y Jardin,59,2907.28
+2026-02-01,HOGA001,Set Sabanas Microfibra Queen,Hogar y Jardin,82,4081.39
+2026-03-01,HOGA001,Set Sabanas Microfibra Queen,Hogar y Jardin,48,2463.59
+2026-04-01,HOGA001,Set Sabanas Microfibra Queen,Hogar y Jardin,84,4283.46
+2026-05-01,HOGA001,Set Sabanas Microfibra Queen,Hogar y Jardin,156,7765.59
+2026-06-01,HOGA001,Set Sabanas Microfibra Queen,Hogar y Jardin,76,3890.19
+2026-01-01,HOGA002,Lampara LED de Mesa,Hogar y Jardin,302,10275.26
+2026-02-01,HOGA002,Lampara LED de Mesa,Hogar y Jardin,154,5307.48
+2026-03-01,HOGA002,Lampara LED de Mesa,Hogar y Jardin,151,5302.47
+2026-04-01,HOGA002,Lampara LED de Mesa,Hogar y Jardin,380,13392.46
+2026-05-01,HOGA002,Lampara LED de Mesa,Hogar y Jardin,245,8437.14
+2026-06-01,HOGA002,Lampara LED de Mesa,Hogar y Jardin,272,9694.74
+2026-01-01,HOGA003,Sarten Antiadherente 28cm,Hogar y Jardin,273,10707.24
+2026-02-01,HOGA003,Sarten Antiadherente 28cm,Hogar y Jardin,256,10502.07
+2026-03-01,HOGA003,Sarten Antiadherente 28cm,Hogar y Jardin,335,13585.59
+2026-04-01,HOGA003,Sarten Antiadherente 28cm,Hogar y Jardin,208,8461.34
+2026-05-01,HOGA003,Sarten Antiadherente 28cm,Hogar y Jardin,196,7621.11
+2026-06-01,HOGA003,Sarten Antiadherente 28cm,Hogar y Jardin,309,12591.63
+2026-01-01,HOGA004,Almohada Viscoelastica,Hogar y Jardin,84,3851.84
+2026-02-01,HOGA004,Almohada Viscoelastica,Hogar y Jardin,57,2589.05
+2026-03-01,HOGA004,Almohada Viscoelastica,Hogar y Jardin,94,4321.51
+2026-04-01,HOGA004,Almohada Viscoelastica,Hogar y Jardin,95,4276.46
+2026-05-01,HOGA004,Almohada Viscoelastica,Hogar y Jardin,139,6076.36
+2026-06-01,HOGA004,Almohada Viscoelastica,Hogar y Jardin,105,4855.05
+2026-01-01,HOGA005,Maceta Ceramica Decorativa,Hogar y Jardin,140,2814.82
+2026-02-01,HOGA005,Maceta Ceramica Decorativa,Hogar y Jardin,178,3518.44
+2026-03-01,HOGA005,Maceta Ceramica Decorativa,Hogar y Jardin,314,6132.11
+2026-04-01,HOGA005,Maceta Ceramica Decorativa,Hogar y Jardin,408,8035.89
+2026-05-01,HOGA005,Maceta Ceramica Decorativa,Hogar y Jardin,373,7465.18
+2026-06-01,HOGA005,Maceta Ceramica Decorativa,Hogar y Jardin,450,9113.93
+2026-01-01,HOGA006,Organizador Cajones x5,Hogar y Jardin,272,4003.16
+2026-02-01,HOGA006,Organizador Cajones x5,Hogar y Jardin,158,2391.76
+2026-03-01,HOGA006,Organizador Cajones x5,Hogar y Jardin,218,3299.86
+2026-04-01,HOGA006,Organizador Cajones x5,Hogar y Jardin,202,2991.7
+2026-05-01,HOGA006,Organizador Cajones x5,Hogar y Jardin,276,4094.09
+2026-06-01,HOGA006,Organizador Cajones x5,Hogar y Jardin,384,5627.44
+2026-01-01,DEPO001,Mancuernas Ajustables 20kg,Deportes y Fitness,40,5956.1
+2026-02-01,DEPO001,Mancuernas Ajustables 20kg,Deportes y Fitness,26,3853.17
+2026-03-01,DEPO001,Mancuernas Ajustables 20kg,Deportes y Fitness,59,8745.27
+2026-04-01,DEPO001,Mancuernas Ajustables 20kg,Deportes y Fitness,39,5877.68
+2026-05-01,DEPO001,Mancuernas Ajustables 20kg,Deportes y Fitness,51,7622.94
+2026-06-01,DEPO001,Mancuernas Ajustables 20kg,Deportes y Fitness,47,7173.77
+2026-01-01,DEPO002,Colchoneta Yoga 6mm,Deportes y Fitness,322,9465.4
+2026-02-01,DEPO002,Colchoneta Yoga 6mm,Deportes y Fitness,111,3361.62
+2026-03-01,DEPO002,Colchoneta Yoga 6mm,Deportes y Fitness,263,8038.06
+2026-04-01,DEPO002,Colchoneta Yoga 6mm,Deportes y Fitness,330,9784.13
+2026-05-01,DEPO002,Colchoneta Yoga 6mm,Deportes y Fitness,372,10837.94
+2026-06-01,DEPO002,Colchoneta Yoga 6mm,Deportes y Fitness,303,9147.64
+2026-01-01,DEPO003,Bicicleta Estatica Pro,Deportes y Fitness,13,7759.83
+2026-02-01,DEPO003,Bicicleta Estatica Pro,Deportes y Fitness,12,7294.2
+2026-03-01,DEPO003,Bicicleta Estatica Pro,Deportes y Fitness,12,7089.28
+2026-04-01,DEPO003,Bicicleta Estatica Pro,Deportes y Fitness,19,11668.38
+2026-05-01,DEPO003,Bicicleta Estatica Pro,Deportes y Fitness,25,15250.32
+2026-06-01,DEPO003,Bicicleta Estatica Pro,Deportes y Fitness,12,7397.72
+2026-01-01,DEPO004,Cuerda de Saltar Premium,Deportes y Fitness,209,4192.3
+2026-02-01,DEPO004,Cuerda de Saltar Premium,Deportes y Fitness,296,5901.58
+2026-03-01,DEPO004,Cuerda de Saltar Premium,Deportes y Fitness,316,6328.64
+2026-04-01,DEPO004,Cuerda de Saltar Premium,Deportes y Fitness,316,6487.41
+2026-05-01,DEPO004,Cuerda de Saltar Premium,Deportes y Fitness,427,8697.06
+2026-06-01,DEPO004,Cuerda de Saltar Premium,Deportes y Fitness,473,9642.81
+2026-01-01,DEPO005,Guantes de Boxeo 12oz,Deportes y Fitness,95,6513.07
+2026-02-01,DEPO005,Guantes de Boxeo 12oz,Deportes y Fitness,82,5825.88
+2026-03-01,DEPO005,Guantes de Boxeo 12oz,Deportes y Fitness,92,6447.31
+2026-04-01,DEPO005,Guantes de Boxeo 12oz,Deportes y Fitness,135,9414.56
+2026-05-01,DEPO005,Guantes de Boxeo 12oz,Deportes y Fitness,101,6999.37
+2026-06-01,DEPO005,Guantes de Boxeo 12oz,Deportes y Fitness,140,9593.32
+2026-01-01,DEPO006,Botella Termica 750ml,Deportes y Fitness,196,4958.7
+2026-02-01,DEPO006,Botella Termica 750ml,Deportes y Fitness,113,2795.22
+2026-03-01,DEPO006,Botella Termica 750ml,Deportes y Fitness,235,5769.35
+2026-04-01,DEPO006,Botella Termica 750ml,Deportes y Fitness,260,6602.58
+2026-05-01,DEPO006,Botella Termica 750ml,Deportes y Fitness,477,12175.37
+2026-06-01,DEPO006,Botella Termica 750ml,Deportes y Fitness,441,11005.37
